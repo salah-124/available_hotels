@@ -18,9 +18,17 @@ Flutter · Dart · Gap
 
 <img src="docs/screenshots/01-hotel-destinations.png" alt="Hotel Destinations" width="240"> <img src="docs/screenshots/02-more-destinations.png" alt="More Destinations" width="240">
 
-## Demo
+## Project Structure
 
-[▶ Watch the demo video](docs/demo.mp4)
+```text
+lib/
+├── main.dart                    # app entry point
+├── home_view.dart               # hotel-destinations screen
+├── coustom_available_hotel.dart # reusable hotel-card component
+└── coustom_text.dart            # reusable text component
+```
+
+A deliberately small course-task structure: one screen composed from reusable custom components.
 
 ## Getting Started
 
