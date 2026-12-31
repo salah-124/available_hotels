@@ -16,7 +16,7 @@ Flutter · Dart · Gap
 
 ## Screenshots
 
-<img src="docs/screenshots/01-hotel-destinations.png" alt="Hotel Destinations" width="240"> <img src="docs/screenshots/02-more-destinations.png" alt="More Destinations" width="240">
+<img src="docs/screenshots/hotels-01.jpg" alt="Hotel Destinations" width="240"> <img src="docs/screenshots/hotels-02.jpg" alt="More Destinations" width="240">
 
 ## Project Structure
 
